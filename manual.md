@@ -55,30 +55,22 @@ let g:dein#install_github_api_token = 'your github token'
 repo = 'takkii/vim-com'
 ```
 
-#### Neovim / init.vim
+#### vim-plug
 
 ```VimL
-" else Config: start ---------------------
+Plug 'takkii/vim-com'
+```
 
+#### Example Neovim/init.vim
+
+```VimL
 source ~/.config/nvim/repos/github.com/takkii/vim-com/plugins/refac.vim
-
-or
-
-source ~/.config/nvim/.cache/dein/repos/github.com/takkii/vim-com/plugins/refac.vim
-
-" else Config: end -----------------------
 ```
 
-#### Vim / .vimrc
+#### Example Vim/.vimrc
 
 ```VimL
-" else Config: start ---------------------
-
 source ~/.vim/repos/github.com/takkii/vim-com/plugins/refac.vim
-
-or
-
-source ~/.cache/dein/repos/github.com/takkii/vim-com/plugins/refac.vim
-
-" else Config: end -----------------------
 ```
+
+etc.
