@@ -28,3 +28,7 @@ command UIOpen :lua require('dapui').open()
 command UIClose :lua require('dapui').close()
 command UIToggle :lua require('dapui').toggle()
 ```
+
+#### 設定閲覧
+
+> :h vim-com
