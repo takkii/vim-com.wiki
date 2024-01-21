@@ -32,3 +32,5 @@ command UIToggle :lua require('dapui').toggle()
 #### 設定閲覧
 
 > :h vim-com
+
+※ 短縮コマンドと元コマンドを閲覧できます。
