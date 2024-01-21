@@ -34,3 +34,14 @@ command UIToggle :lua require('dapui').toggle()
 > :h vim-com
 
 ※ 短縮コマンドと元コマンドを閲覧できます。
+
+#### 反映
+
+```VimL
+" vim-com
+if filereadable(expand('~/.neovim/plugged/vim-com/plugins/refac.vim'))
+  source ~/.neovim/plugged/vim-com/plugins/refac.vim
+endif
+```
+
+※ vim-plug管理のとき、init.vimなどに書きます。
