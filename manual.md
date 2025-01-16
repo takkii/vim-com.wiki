@@ -1,4 +1,4 @@
-### 設定閲覧
+### 閲覧
 
 ```markdown
 " VIM-PLUG
@@ -27,7 +27,7 @@ command VH :call Himekuri()
 
 ※ 短縮コマンドと元コマンドを閲覧できます。
 
-#### 設定例 (vim)
+#### 例 (vim)
 
 ```VimL
 " vim-com
