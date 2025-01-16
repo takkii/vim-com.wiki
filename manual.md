@@ -27,12 +27,12 @@ command VH :call Himekuri()
 
 ※ 短縮コマンドと元コマンドを閲覧できます。
 
-#### 設定例
+#### 設定例 (vim)
 
 ```VimL
 " vim-com
-if filereadable(expand('~/.neovim/plugged/vim-com/plugins/refac.vim'))
-  source ~/.neovim/plugged/vim-com/plugins/refac.vim
+if filereadable(expand('~/.vim/plugged/vim-com/plugins/refac.vim'))
+  source ~/.vim/plugged/vim-com/plugins/refac.vim
 endif
 ```
 
